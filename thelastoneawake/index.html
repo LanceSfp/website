@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Last One Awake - Horror Game</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Creepster&family=Orbitron:wght@400;700;900&family=Special+Elite&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../transition.css">
+</head>
+
+<body>
+    <!-- Glitch overlay -->
+    <div class="glitch-overlay"></div>
+
+    <!-- Navigation -->
+    <nav class="horror-nav">
+        <div class="nav-container">
+            <div class="logo-text glitch-text" data-text="TLOA">TLOA</div>
+            <div class="nav-links">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#media" class="nav-link">Media</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="noise-overlay"></div>
+            <div class="vignette"></div>
+            <div class="scanlines"></div>
+        </div>
+
+        <div class="hero-content">
+            <div class="game-logo">
+                <img src="../TLOA Logo.png" alt="The Last One Awake" class="logo-image">
+            </div>
+            <p class="hero-subtitle flicker-text">
+                A psychological horror game where reality distorts and death reshapes the world
+            </p>
+            <div class="hero-buttons">
+                <a href="#about" class="btn btn-primary">Enter the Nightmare</a>
+                <a href="#media" class="btn btn-secondary">Watch Trailer</a>
+            </div>
+        </div>
+
+        <div class="floating-entities">
+            <div class="entity entity-1"></div>
+            <div class="entity entity-2"></div>
+            <div class="entity entity-3"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title glitch-text-small" data-text="ABOUT THE GAME">ABOUT THE GAME</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="flicker-text">
+                        You roam a city frozen in sudden silence, hunted by an unseen entity that listens, learns, and
+                        speaks in the voices of the lost.
+                    </p>
+                    <p class="flicker-text">
+                        As reality distorts and death reshapes the world, the game blurs the line between player and
+                        character—until you're no longer sure if you're surviving the nightmare… or sustaining it.
+                    </p>
+                    <p class="flicker-text">
+                        Every step could be your last. Every sound could be your doom. Every shadow could be watching.
+                    </p>
+                </div>
+                <div class="about-image">
+                    <img src="../TLOAImage.png" alt="The Last One Awake Game" class="game-screenshot">
+                    <div class="image-overlay"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title glitch-text-small" data-text="FEATURES">FEATURES</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">👁️</div>
+                    <h3 class="feature-title">Psychological Horror</h3>
+                    <p class="feature-description">Experience true psychological terror as reality bends and breaks
+                        around you.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎭</div>
+                    <h3 class="feature-title">Adaptive AI</h3>
+                    <p class="feature-description">An entity that learns from your actions, adapting its tactics to hunt
+                        you down.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌃</div>
+                    <h3 class="feature-title">Frozen City</h3>
+                    <p class="feature-description">Explore a city frozen in time, where every corner hides unspeakable
+                        horrors.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔊</div>
+                    <h3 class="feature-title">Sound-Based Horror</h3>
+                    <p class="feature-description">The entity listens. Make a sound, and it will find you. Silence is
+                        your only ally.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💀</div>
+                    <h3 class="feature-title">Death Reshapes Reality</h3>
+                    <p class="feature-description">Each death changes the world, making it more dangerous and
+                        unpredictable.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎮</div>
+                    <h3 class="feature-title">Immersive Experience</h3>
+                    <p class="feature-description">Blur the line between player and character in this meta-horror
+                        experience.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Media Section -->
+    <section id="media" class="media">
+        <div class="container">
+            <h2 class="section-title glitch-text-small" data-text="MEDIA">MEDIA</h2>
+            <div class="media-content">
+                <div class="media-item">
+                    <div class="media-placeholder">
+                        <div class="play-button">▶</div>
+                        <p>Trailer Coming Soon</p>
+                    </div>
+                </div>
+                <div class="media-gallery">
+                    <div class="gallery-item">
+                        <img src="../TLOAImage.png" alt="Screenshot 1">
+                        <div class="gallery-overlay"></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="../TLOAImage.png" alt="Screenshot 2">
+                        <div class="gallery-overlay"></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="../TLOAImage.png" alt="Screenshot 3">
+                        <div class="gallery-overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title glitch-text-small" data-text="STAY CONNECTED">STAY CONNECTED</h2>
+            <div class="contact-content">
+                <p class="flicker-text">Follow us for updates, news, and nightmares.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link">Twitter</a>
+                    <a href="#" class="social-link">Discord</a>
+                    <a href="#" class="social-link">Steam</a>
+                    <a href="#" class="social-link">YouTube</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="horror-footer">
+        <div class="container">
+            <p class="flicker-text">&copy; 2024 The Last One Awake. All rights reserved.</p>
+            <p class="flicker-text-small">Enter at your own risk.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="../transition.js"></script>
+</body>
+
+</html>

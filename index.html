@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Personal Website</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="shuffle.js" defer></script>
+    <script src="https://unpkg.com/three@0.149.0/build/three.min.js" onload="console.log('Three.js script loaded');"
+        onerror="console.error('Three.js script failed to load');"></script>
+    <style>
+        /* Loading state for background */
+        #liquid-ether-container:empty::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(82, 39, 255, 0.1), rgba(255, 159, 252, 0.1), rgba(177, 158, 239, 0.1));
+            animation: pulse 3s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                opacity: 0.3;
+            }
+
+            50% {
+                opacity: 0.6;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="transition.css">
+</head>
+
+<body>
+    <div class="card-nav-container">
+        <nav class="card-nav" id="cardNav">
+            <div class="card-nav-top">
+                <div class="hamburger-menu" id="hamburgerMenu" role="button" aria-label="Open menu" tabindex="0">
+                    <div class="hamburger-line"></div>
+                    <div class="hamburger-line"></div>
+                </div>
+
+                <div class="logo-container">
+                    <div class="logo">Home</div>
+                </div>
+
+                <button type="button" class="card-nav-cta-button">Coming Soon</button>
+            </div>
+
+            <div class="card-nav-content" aria-hidden="true">
+                <div class="nav-card" data-card="0">
+                    <div class="nav-card-label">Home</div>
+                    <div class="nav-card-links">
+                        <a href="#home" class="nav-card-link" aria-label="Go to home section">
+                            <svg class="nav-card-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M7 17L17 7M17 7H7M17 7V17" />
+                            </svg>
+                            Home
+                        </a>
+                    </div>
+                </div>
+
+                <div class="nav-card" data-card="1">
+                    <div class="nav-card-label">Projects</div>
+                    <div class="nav-card-links">
+                        <a href="#projects" class="nav-card-link" aria-label="Go to projects section">
+                            <svg class="nav-card-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M7 17L17 7M17 7H7M17 7V17" />
+                            </svg>
+                            View Projects
+                        </a>
+                    </div>
+                </div>
+
+                <div class="nav-card" data-card="2">
+                    <div class="nav-card-label">Contact</div>
+                    <div class="nav-card-links">
+                        <a href="#contact" class="nav-card-link" aria-label="Go to contact section">
+                            <svg class="nav-card-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M7 17L17 7M17 7H7M17 7V17" />
+                            </svg>
+                            Get in Touch
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </div>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="gradient-text">Lance Sfp</span>
+                </h1>
+                <p class="hero-subtitle shiny-text">Independent Developer who is looking forward to creating games and
+                    applications that are fun and engaging. Multi talented, best at editing and developing apps</p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                </div>
+            </div>
+            <div class="hero-background" id="liquid-ether-container"></div>
+        </section>
+
+        <section id="projects" class="projects">
+            <div class="projects-split">
+                <div class="project-half project-ag">
+                    <div class="project-background" style="background-image: url('AGImage.png');"></div>
+                    <div class="project-content">
+                        <div class="project-logo project-logo-ag">
+                            <img src="AG Logo.png" alt="Abucay Guardian">
+                        </div>
+                        <a href="#" class="project-btn project-btn-ag">Learn more</a>
+                        <div class="project-description project-description-ag">
+                            <p>A trustworthy emergency companion for Abucay residents. Providing reliable support and
+                                critical information when it matters most.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-half project-tloa">
+                    <div class="project-background" style="background-image: url('TLOAImage.png');"></div>
+                    <div class="project-content">
+                        <div class="project-logo project-logo-tloa">
+                            <img src="TLOA Logo.png" alt="The Last One Awake">
+                        </div>
+                        <a href="thelastoneawake/" class="project-btn project-btn-tloa">Learn more</a>
+                        <div class="project-description project-description-tloa">
+                            <p>A psychological horror game where you roam a city frozen in sudden silence, hunted by an
+                                unseen entity that listens, learns, and speaks in the voices of the lost. As reality
+                                distorts and death reshapes the world, the game blurs the line between player and
+                                character—until you're no longer sure if you're surviving the nightmare… or sustaining
+                                it.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title">Get in Touch</h2>
+                <p class="section-subtitle">Let's connect and collaborate</p>
+                <div class="contact-content">
+                    <p>Feel free to reach out for collaborations, questions, or just to say hello.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Card Navigation
+        document.addEventListener('DOMContentLoaded', function () {
+            const nav = document.getElementById('cardNav');
+            const hamburger = document.getElementById('hamburgerMenu');
+            if (!nav || !hamburger) return;
+
+            const content = nav.querySelector('.card-nav-content');
+            const cards = nav.querySelectorAll('.nav-card');
+            let isExpanded = false;
+            let tl = null;
+
+            function calculateHeight() {
+                if (!nav || !content) return 260;
+
+                const isMobile = window.matchMedia('(max-width: 768px)').matches;
+                if (isMobile) {
+                    const wasVisible = content.style.visibility;
+                    const wasPointerEvents = content.style.pointerEvents;
+                    const wasPosition = content.style.position;
+                    const wasHeight = content.style.height;
+
+                    content.style.visibility = 'visible';
+                    content.style.pointerEvents = 'auto';
+                    content.style.position = 'static';
+                    content.style.height = 'auto';
+
+                    content.offsetHeight;
+
+                    const topBar = 60;
+                    const padding = 16;
+                    const contentHeight = content.scrollHeight;
+
+                    content.style.visibility = wasVisible;
+                    content.style.pointerEvents = wasPointerEvents;
+                    content.style.position = wasPosition;
+                    content.style.height = wasHeight;
+
+                    return topBar + contentHeight + padding;
+                }
+                return 260;
+            }
+
+            function createTimeline() {
+                if (!nav || !cards.length) return null;
+
+                gsap.set(nav, { height: 60, overflow: 'hidden' });
+                gsap.set(cards, { y: 50, opacity: 0 });
+
+                const timeline = gsap.timeline({ paused: true });
+
+                timeline.to(nav, {
+                    height: calculateHeight(),
+                    duration: 0.4,
+                    ease: 'power3.out'
+                });
+
+                timeline.to(cards, {
+                    y: 0,
+                    opacity: 1,
+                    duration: 0.4,
+                    ease: 'power3.out',
+                    stagger: 0.08
+                }, '-=0.1');
+
+                return timeline;
+            }
+
+            function initTimeline() {
+                tl = createTimeline();
+            }
+
+            function toggleMenu() {
+                if (!tl) return;
+
+                if (!isExpanded) {
+                    hamburger.classList.add('open');
+                    hamburger.setAttribute('aria-label', 'Close menu');
+                    nav.classList.add('open');
+                    content.setAttribute('aria-hidden', 'false');
+                    isExpanded = true;
+                    tl.play(0);
+                } else {
+                    hamburger.classList.remove('open');
+                    hamburger.setAttribute('aria-label', 'Open menu');
+                    nav.classList.remove('open');
+                    content.setAttribute('aria-hidden', 'true');
+                    isExpanded = false;
+                    tl.eventCallback('onReverseComplete', () => {
+                        isExpanded = false;
+                    });
+                    tl.reverse();
+                }
+            }
+
+            function handleResize() {
+                if (!tl) return;
+
+                if (isExpanded) {
+                    const newHeight = calculateHeight();
+                    gsap.set(nav, { height: newHeight });
+
+                    tl.kill();
+                    const newTl = createTimeline();
+                    if (newTl) {
+                        newTl.progress(1);
+                        tl = newTl;
+                    }
+                } else {
+                    tl.kill();
+                    const newTl = createTimeline();
+                    if (newTl) {
+                        tl = newTl;
+                    }
+                }
+            }
+
+            // Initialize
+            initTimeline();
+
+            hamburger.addEventListener('click', toggleMenu);
+            hamburger.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    toggleMenu();
+                }
+            });
+
+            window.addEventListener('resize', handleResize);
+
+            // Close menu when clicking outside
+            document.addEventListener('click', (e) => {
+                if (isExpanded && !nav.contains(e.target) && !hamburger.contains(e.target)) {
+                    toggleMenu();
+                }
+            });
+        });
+    </script>
+    <script>
+        // Load scripts in correct order after Three.js
+        function loadScripts() {
+            if (typeof THREE === 'undefined') {
+                console.warn('⚠ THREE not defined yet, waiting...');
+                setTimeout(loadScripts, 50);
+                return;
+            }
+
+            console.log('✓ Three.js is available, loading LiquidEther...');
+
+            // Load liquid-ether.js
+            const liquidScript = document.createElement('script');
+            liquidScript.src = 'liquid-ether.js';
+            liquidScript.onload = function () {
+                console.log('✓ liquid-ether.js loaded');
+            };
+            liquidScript.onerror = function () {
+                console.error('✗ Failed to load liquid-ether.js');
+            };
+            document.body.appendChild(liquidScript);
+
+            // Load script.js
+            const mainScript = document.createElement('script');
+            mainScript.src = 'script.js';
+            document.body.appendChild(mainScript);
+        }
+
+        // Start loading scripts when DOM is ready
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', function () {
+                setTimeout(loadScripts, 100);
+            });
+        } else {
+            setTimeout(loadScripts, 100);
+        }
+    </script>
+    <script>
+        // Debug: Check if Three.js loaded
+        window.addEventListener('load', () => {
+            console.log('=== LiquidEther Debug Info ===');
+            if (typeof THREE !== 'undefined') {
+                console.log('✓ Three.js loaded successfully');
+                console.log('Three.js version:', THREE.REVISION || 'unknown');
+                console.log('WebGLRenderer available:', typeof THREE.WebGLRenderer !== 'undefined');
+            } else {
+                console.error('✗ Three.js failed to load');
+            }
+            const container = document.getElementById('liquid-ether-container');
+            if (container) {
+                console.log('✓ Container found');
+                const rect = container.getBoundingClientRect();
+                console.log('Container dimensions:', rect.width, 'x', rect.height);
+                console.log('Container position:', container.style.position);
+                const canvas = container.querySelector('canvas');
+                if (canvas) {
+                    console.log('✓ Canvas created');
+                    console.log('Canvas dimensions:', canvas.width, 'x', canvas.height);
+                    console.log('Canvas style:', window.getComputedStyle(canvas).display);
+                } else {
+                    console.warn('⚠ Canvas not found yet (may still be initializing)');
+                }
+            } else {
+                console.error('✗ Container not found');
+            }
+            console.log('===========================');
+        });
+
+        // Projects hover effects
+        document.addEventListener('DOMContentLoaded', () => {
+            const projectsSplit = document.querySelector('.projects-split');
+            const projectAG = document.querySelector('.project-ag');
+            const projectTLOA = document.querySelector('.project-tloa');
+
+            if (projectsSplit && projectAG && projectTLOA) {
+                projectAG.addEventListener('mouseenter', () => {
+                    projectsSplit.classList.add('ag-hovered');
+                    projectsSplit.classList.remove('tloa-hovered');
+                });
+
+                projectAG.addEventListener('mouseleave', () => {
+                    projectsSplit.classList.remove('ag-hovered');
+                });
+
+                projectTLOA.addEventListener('mouseenter', () => {
+                    projectsSplit.classList.add('tloa-hovered');
+                    projectsSplit.classList.remove('ag-hovered');
+                });
+
+                projectTLOA.addEventListener('mouseleave', () => {
+                    projectsSplit.classList.remove('tloa-hovered');
+                });
+            }
+        });
+    </script>
+    <script src="transition.js"></script>
+</body>
+
+</html>
